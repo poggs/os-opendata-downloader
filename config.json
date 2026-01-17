@@ -1,0 +1,46 @@
+{
+  "os_api_root": "https://api.os.uk/downloads/v1",
+  "api_key": "",
+  "data_path": "./download",
+  "products": [
+    {
+      "name": "BoundaryLine"
+    },
+    {
+      "name": "CodePointOpen"
+    },
+    {
+      "name": "LIDS"
+    },
+    {
+      "name": "OsGreenspace"
+    },
+    {
+      "name": "OpenMapLocal"
+    },
+    {
+      "name": "OpenNames"
+    },
+    {
+      "name": "OpenRivers"
+    },
+    {
+      "name": "OpenRoads"
+    },
+    {
+      "name": "OpenTOID"
+    },
+    {
+      "name": "OpenUPRN"
+    },
+    {
+      "name": "OpenUSRN"
+    },
+    {
+      "name": "Terrain50"
+    },
+    {
+      "name": "VectorMapDistrict"
+    }
+  ]
+}
